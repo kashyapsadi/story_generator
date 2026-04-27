@@ -2,7 +2,7 @@ import streamlit as st
 import google.generativeai as genai
 
 # --- 1. API SETUP ---
-API_KEY = "AIzaSyA1QTReOCoH4v7ZzKHHdoPUZ0SCe2BBr5o"
+API_KEY = st.secrets["API_KEY"]
 genai.configure(api_key=API_KEY)
 
 # --- 2. DYNAMIC MODEL CHECK (Prevents 404 Error) ---
